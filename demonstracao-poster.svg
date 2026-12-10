@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="630" viewBox="0 0 1120 630" role="img" aria-labelledby="title"><title id="title">Prévia da biblioteca e do guia em PDF</title><defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#183248"/><stop offset="1" stop-color="#0a1627"/></linearGradient><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0v26" fill="none" stroke="#8cbdd5" stroke-opacity=".14"/></pattern></defs>
+<rect width="1120" height="630" rx="20" fill="url(#bg)"/><rect width="1120" height="630" rx="20" fill="url(#grid)"/>
+<g font-family="system-ui,Arial,sans-serif">
+<rect x="84" y="88" width="590" height="438" rx="21" fill="#142439" stroke="#486681" stroke-width="2"/><path d="M84 145h590" stroke="#486681" stroke-width="2"/><g><circle cx="110" cy="118" r="6" fill="#8bf4d3"/><circle cx="130" cy="118" r="6" fill="#7291a8"/><circle cx="150" cy="118" r="6" fill="#7291a8"/></g>
+<text x="180" y="124" fill="#bbd1e4" font-size="15" font-weight="700" letter-spacing="1.7">MODUS ACADEMIA / BIBLIOTECA</text>
+<text x="117" y="201" fill="#f2f8ff" font-size="34" font-weight="760">Projeto por projeto.</text>
+<text x="118" y="234" fill="#9fc0d6" font-size="17">Escolha uma trilha e abra o guia.</text>
+<rect x="118" y="265" width="510" height="44" rx="9" fill="#0e1c2e" stroke="#486681"/><circle cx="143" cy="286" r="7" stroke="#9fc0d6" stroke-width="2" fill="none"/><path d="m148 291 6 6" stroke="#9fc0d6" stroke-width="2"/><text x="169" y="292" fill="#9fc0d6" font-size="14">Buscar projeto</text>
+<g fill="#1a3048" stroke="#486681"><rect x="118" y="332" width="154" height="150" rx="10"/><rect x="294" y="332" width="154" height="150" rx="10"/><rect x="470" y="332" width="154" height="150" rx="10"/></g>
+<g fill="#8bf4d3" font-size="14" font-weight="760"><text x="134" y="362">001 · REVISÃO</text><text x="310" y="362">002 · LOGS</text><text x="486" y="362">003 · TESTES</text></g>
+<g stroke="#9fc0d6" opacity=".85" stroke-width="3"><path d="M135 391h103m-103 15h78m98-15h103m-103 15h78m98-15h103m-103 15h78"/></g>
+<g fill="#8bf4d3"><rect x="134" y="433" width="82" height="26" rx="5"/><rect x="310" y="433" width="82" height="26" rx="5"/><rect x="486" y="433" width="82" height="26" rx="5"/></g>
+<g fill="#143047" font-size="12" font-weight="750"><text x="148" y="451">Abrir PDF</text><text x="324" y="451">Abrir PDF</text><text x="500" y="451">Abrir PDF</text></g>
+<rect x="710" y="111" width="325" height="39" rx="10" fill="#163d44" stroke="#509b92"/><text x="873" y="136" text-anchor="middle" fill="#a3fbdc" font-size="15" font-weight="750" letter-spacing="1.6">GUIA EM PDF</text>
+<rect x="711" y="177" width="324" height="341" rx="15" fill="#e9f2f7" stroke="#80a2b8" stroke-width="2"/><rect x="735" y="203" width="275" height="93" rx="7" fill="#12324c"/><text x="752" y="237" fill="#99f5d7" font-size="14" font-weight="700" letter-spacing="1.2">PROJETO PRÁTICO</text><text x="752" y="274" fill="#f5fbff" font-size="24" font-weight="750">Do cenário ao teste</text>
+<g fill="#12324c" font-size="17" font-weight="750"><text x="735" y="337">01  Cenário</text><text x="735" y="393">02  Tarefa</text><text x="735" y="449">03  Resultado esperado</text></g><g stroke="#7292a7" stroke-width="3"><path d="M736 354h241m-241 56h241m-241 56h241"/></g>
+</g></svg>

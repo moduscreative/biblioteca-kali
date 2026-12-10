@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "title": "Busca de livros com parâmetros",
+    "track": "Código e dados defensivos",
+    "level": "Básico",
+    "summary": "Substitua a interpolação de texto numa consulta de catálogo por uma busca exata parametrizada e documente os testes.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-001.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-001.zip"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Linha do tempo de um alerta de acesso",
+    "track": "Código e dados defensivos",
+    "level": "Intermediário",
+    "summary": "Reconstrua um alerta fictício de leitura de arquivo, deduplique registros e separe fatos de hipóteses.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-002.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-002.zip"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Truncamento de campo opt-in",
+    "track": "Código e dados defensivos",
+    "level": "Básico",
+    "summary": "Um cadastro de oficina perdeu a opção de consentimento de alguns registros importados.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-003.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-003.zip"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Exportação de dados sem e-mail",
+    "track": "Código e dados defensivos",
+    "level": "Intermediário",
+    "summary": "O quadro de estoque precisa compartilhar totais com parceiros, sem contatos pessoais.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-004.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-004.zip"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Campos extras numa atualização de perfil",
+    "track": "Código e dados defensivos",
+    "level": "Intermediário",
+    "summary": "Uma integração de eventos deveria atualizar apenas apelido e fuso.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-005.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-005.zip"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Dados ausentes na configuração",
+    "track": "Código e dados defensivos",
+    "level": "Intermediário",
+    "summary": "Serviço fictício de favoritos não deve adivinhar parâmetros críticos no arranque.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-006.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-006.zip"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Campos monetários sem arredondamento oculto",
+    "track": "Código e dados defensivos",
+    "level": "Intermediário",
+    "summary": "A equipe de suporte compara valores importados de reembolsos fictícios.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-007.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-007.zip"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Identificadores longos preservados",
+    "track": "Código e dados defensivos",
+    "level": "Intermediário",
+    "summary": "Planilha do suporte precisa manter IDs sem transformá-los em números.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-008.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-008.zip"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Preservação de configuração em falha de escrita",
+    "track": "Código e dados defensivos",
+    "level": "Básico",
+    "summary": "A agenda de laboratório não pode perder sua última configuração boa.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-009.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-009.zip"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Divulgação mínima em mensagens de erro",
+    "track": "Código e dados defensivos",
+    "level": "Intermediário",
+    "summary": "Leitores de um portal fictício precisam de erros úteis sem detalhes internos.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-010.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-010.zip"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Ordenação de eventos empatados",
+    "track": "Código e dados defensivos",
+    "level": "Intermediário",
+    "summary": "Um catálogo recebe eventos com o mesmo carimbo de tempo e retorna as entradas em ordens diferentes.",
+    "pages": 10,
+    "pdf": "pdfs/projeto-011.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-011.zip"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Reprocessamento sem pedido duplicado",
+    "track": "Código e dados defensivos",
+    "level": "Intermediário",
+    "summary": "A importação pode receber o mesmo evento após a fila reiniciar.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-012.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-012.zip"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Limites de tamanho no relatório",
+    "track": "Código e dados defensivos",
+    "level": "Avançado",
+    "summary": "Um coletor de inventário deve validar o tamanho antes de carregar arquivos na memória.",
+    "pages": 10,
+    "pdf": "pdfs/projeto-013.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-013.zip"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Regras de exclusão em dados de teste",
+    "track": "Código e dados defensivos",
+    "level": "Intermediário",
+    "summary": "O time de treinamento quer apagar rascunhos, mas preserva o conjunto aprovado.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-014.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-014.zip"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Mudança segura no esquema de consentimento",
+    "track": "Código e dados defensivos",
+    "level": "Avançado",
+    "summary": "Uma migração deve separar consentimento desconhecido de consentimento negado.",
+    "pages": 15,
+    "pdf": "pdfs/projeto-015.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-015.zip"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Separação de pastas do laboratório",
+    "track": "Linux, permissões e estação de trabalho",
+    "level": "Básico",
+    "summary": "Alunos e instrutores compartilham um laboratório, mas só instrutores aprovam relatórios.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-016.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-016.zip"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Permissões antes de arquivar um relatório",
+    "track": "Linux, permissões e estação de trabalho",
+    "level": "Intermediário",
+    "summary": "Um relatório foi criado com leitura mais ampla do que o padrão esperado.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-017.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-017.zip"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Acesso herdado em pasta de turma",
+    "track": "Linux, permissões e estação de trabalho",
+    "level": "Básico",
+    "summary": "O acesso depende do modo da pasta além do modo do arquivo.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-018.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-018.zip"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Diagnóstico de armazenamento sem escrita",
+    "track": "Linux, permissões e estação de trabalho",
+    "level": "Intermediário",
+    "summary": "Uma estação sintética acusa falta de espaço, mas os arquivos de treino não podem ser removidos.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-019.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-019.zip"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Relatório de serviços aprovados",
+    "track": "Linux, permissões e estação de trabalho",
+    "level": "Intermediário",
+    "summary": "Uma imagem de laboratório deve executar apenas dois serviços esperados.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-020.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-020.zip"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Conferência de propriedade de arquivos",
+    "track": "Linux, permissões e estação de trabalho",
+    "level": "Intermediário",
+    "summary": "Um pacote de estudo foi extraído com dono divergente nos artefatos.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-021.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-021.zip"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Controle de variáveis da sessão",
+    "track": "Linux, permissões e estação de trabalho",
+    "level": "Intermediário",
+    "summary": "Uma saída de diagnóstico inclui variáveis que não deveriam ser arquivadas.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-022.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-022.zip"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Relógio da estação e evidência",
+    "track": "Linux, permissões e estação de trabalho",
+    "level": "Intermediário",
+    "summary": "Três estações fornecem horários em fusos diferentes para a mesma tarefa.",
+    "pages": 10,
+    "pdf": "pdfs/projeto-023.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-023.zip"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Trilha de mudanças em configuração de desktop",
+    "track": "Linux, permissões e estação de trabalho",
+    "level": "Básico",
+    "summary": "O professor precisa saber quais opções mudaram entre dois snapshots de treinamento.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-024.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-024.zip"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Log de tarefas agendadas",
+    "track": "Linux, permissões e estação de trabalho",
+    "level": "Intermediário",
+    "summary": "Um backup didático foi programado mas não mostra sucesso no relatório.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-025.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-025.zip"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Desmontagem segura de ambiente de estudo",
+    "track": "Linux, permissões e estação de trabalho",
+    "level": "Intermediário",
+    "summary": "A VM de estudo deixa dados em pastas compartilhadas ao encerrar.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-026.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-026.zip"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Atualizações com verificação de origem",
+    "track": "Linux, permissões e estação de trabalho",
+    "level": "Intermediário",
+    "summary": "A oficina recebeu PDFs e pacotes de um fornecedor fictício sem registro de origem.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-027.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-027.zip"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Mudança de shell e política de equipe",
+    "track": "Linux, permissões e estação de trabalho",
+    "level": "Avançado",
+    "summary": "Uma conta de laboratório alternou para uma configuração não documentada de shell.",
+    "pages": 10,
+    "pdf": "pdfs/projeto-028.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-028.zip"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Política de mídias removíveis",
+    "track": "Linux, permissões e estação de trabalho",
+    "level": "Intermediário",
+    "summary": "Cópias de trabalho chegam em mídias desconhecidas e a turma precisa separar recebimento de uso.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-029.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-029.zip"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Restauração de estação de treino",
+    "track": "Linux, permissões e estação de trabalho",
+    "level": "Avançado",
+    "summary": "Um snapshot anterior precisa ser comparado à configuração aprovada antes do retorno da turma.",
+    "pages": 15,
+    "pdf": "pdfs/projeto-030.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-030.zip"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Contagem de eventos duplicados",
+    "track": "Telemetria e qualidade de logs",
+    "level": "Básico",
+    "summary": "Dois coletores repetem o mesmo evento de retirada.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-031.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-031.zip"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Dados pessoais na telemetria",
+    "track": "Telemetria e qualidade de logs",
+    "level": "Intermediário",
+    "summary": "Um relatório exporta e-mails de alunos sem precisar identificá-los.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-032.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-032.zip"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Tempo de fila por percentis",
+    "track": "Telemetria e qualidade de logs",
+    "level": "Básico",
+    "summary": "A média esconde tempo de espera excepcional num laboratório fictício.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-033.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-033.zip"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Cobertura de horários",
+    "track": "Telemetria e qualidade de logs",
+    "level": "Intermediário",
+    "summary": "Falhas de coleta podem criar zonas cegas na série diária.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-034.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-034.zip"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Normalização de níveis de log",
+    "track": "Telemetria e qualidade de logs",
+    "level": "Intermediário",
+    "summary": "Um painel recebe eventos com rótulos incompatíveis.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-035.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-035.zip"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Correlação de atividade entre componentes",
+    "track": "Telemetria e qualidade de logs",
+    "level": "Intermediário",
+    "summary": "Uma solicitação fictícia percorre app e fila, mas outro trabalho usa o mesmo horário.",
+    "pages": 10,
+    "pdf": "pdfs/projeto-036.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-036.zip"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Taxa de erro com denominador explícito",
+    "track": "Telemetria e qualidade de logs",
+    "level": "Intermediário",
+    "summary": "Dois turnos reportam apenas quantidade de erros e parecem iguais.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-037.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-037.zip"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Desvio de relógio",
+    "track": "Telemetria e qualidade de logs",
+    "level": "Intermediário",
+    "summary": "Coletores A e B não registram a mesma marca de calibração no mesmo instante.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-038.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-038.zip"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Parser para eventos incompletos",
+    "track": "Telemetria e qualidade de logs",
+    "level": "Básico",
+    "summary": "Um exportador entrega mensagem sem uma coluna obrigatória.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-039.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-039.zip"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "title": "Giro de registros no armazenamento",
+    "track": "Telemetria e qualidade de logs",
+    "level": "Intermediário",
+    "summary": "Arquivos diários fictícios acumulam em disco de treino.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-040.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-040.zip"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "title": "Janela de silêncio de alertas",
+    "track": "Telemetria e qualidade de logs",
+    "level": "Intermediário",
+    "summary": "Uma manutenção programada gera duplicação de avisos operacionais.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-041.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-041.zip"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "title": "Severidade influenciada por contexto",
+    "track": "Telemetria e qualidade de logs",
+    "level": "Intermediário",
+    "summary": "Dois avisos parecidos afetam funções com impactos diferentes.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-042.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-042.zip"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Telemetria sintética de reenvio",
+    "track": "Telemetria e qualidade de logs",
+    "level": "Avançado",
+    "summary": "Uma notificação aparece três vezes no resumo local.",
+    "pages": 10,
+    "pdf": "pdfs/projeto-043.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-043.zip"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "title": "Agrupamento por janela móvel",
+    "track": "Telemetria e qualidade de logs",
+    "level": "Intermediário",
+    "summary": "A equipe quer evitar avisos repetidos sem perder visibilidade.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-044.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-044.zip"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "title": "Contrato de observabilidade para serviço",
+    "track": "Telemetria e qualidade de logs",
+    "level": "Avançado",
+    "summary": "Um serviço fictício entrega registros, mas ninguém sabe quais sinais são obrigatórios.",
+    "pages": 15,
+    "pdf": "pdfs/projeto-045.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-045.zip"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Matriz de acesso do almoxarifado",
+    "track": "Identidade e acesso defensivo",
+    "level": "Básico",
+    "summary": "Papéis diferentes precisam consultar e aprovar movimentações.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-046.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-046.zip"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "title": "Revogação de acesso de temporário",
+    "track": "Identidade e acesso defensivo",
+    "level": "Intermediário",
+    "summary": "A conta de um prestador fictício expirou mas ainda aparece no relatório.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-047.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-047.zip"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "title": "Regra de dupla aprovação",
+    "track": "Identidade e acesso defensivo",
+    "level": "Básico",
+    "summary": "Uma autorização interna precisa de dois revisores distintos.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-048.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-048.zip"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "title": "Conta de serviço com escopo mínimo",
+    "track": "Identidade e acesso defensivo",
+    "level": "Intermediário",
+    "summary": "Um exportador precisa apenas ler relatórios finalizados.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-049.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-049.zip"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "title": "Aceite de convite com validade",
+    "track": "Identidade e acesso defensivo",
+    "level": "Intermediário",
+    "summary": "Um portal de treinamento envia convite sem fornecer senha.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-050.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-050.zip"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "title": "Auditoria de papéis incompatíveis",
+    "track": "Identidade e acesso defensivo",
+    "level": "Intermediário",
+    "summary": "A mesma pessoa não deve solicitar e aprovar uma despesa.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-051.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-051.zip"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "title": "Consulta de registro por proprietário",
+    "track": "Identidade e acesso defensivo",
+    "level": "Intermediário",
+    "summary": "Pedidos de laboratório estão associados a usuários diferentes.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-052.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-052.zip"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "title": "Desligamento de identidade em lote",
+    "track": "Identidade e acesso defensivo",
+    "level": "Intermediário",
+    "summary": "Um fechamento mensal encontra membros com vínculos encerrados.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-053.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-053.zip"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "title": "Acesso emergencial com expiração",
+    "track": "Identidade e acesso defensivo",
+    "level": "Básico",
+    "summary": "Uma sala de treinamento precisa de acesso temporário em incidente simulado.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-054.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-054.zip"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "title": "Política de sessão inativa",
+    "track": "Identidade e acesso defensivo",
+    "level": "Intermediário",
+    "summary": "O terminal didático deve pedir nova autenticação após inatividade.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-055.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-055.zip"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "title": "Escopo de exportação por equipe",
+    "track": "Identidade e acesso defensivo",
+    "level": "Intermediário",
+    "summary": "A área Sul recebe relatórios do Sul, e auditor recebe só totais.",
+    "pages": 10,
+    "pdf": "pdfs/projeto-056.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-056.zip"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "title": "Cadastro de dispositivo fictício",
+    "track": "Identidade e acesso defensivo",
+    "level": "Intermediário",
+    "summary": "Três estações aparecem como confiáveis, mas seus estados diferem.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-057.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-057.zip"
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "title": "Transferência de dono de projeto",
+    "track": "Identidade e acesso defensivo",
+    "level": "Avançado",
+    "summary": "Um projeto muda de equipe sem perder autoria histórica.",
+    "pages": 10,
+    "pdf": "pdfs/projeto-058.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-058.zip"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "title": "Avaliação periódica de privilégios",
+    "track": "Identidade e acesso defensivo",
+    "level": "Intermediário",
+    "summary": "Um treinamento precisa avaliar se as concessões seguem justificadas.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-059.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-059.zip"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "title": "Portal de permissões com prova de decisão",
+    "track": "Identidade e acesso defensivo",
+    "level": "Avançado",
+    "summary": "A direção quer saber por que um acesso foi negado.",
+    "pages": 15,
+    "pdf": "pdfs/projeto-060.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-060.zip"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "title": "Inventário de destinos esperados",
+    "track": "Redes e análise de tráfego gravado",
+    "level": "Básico",
+    "summary": "Uma estação de sala de aula deveria falar só com recursos da intranet fictícia.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-061.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-061.zip"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "title": "Latência por etapa de resolução",
+    "track": "Redes e análise de tráfego gravado",
+    "level": "Intermediário",
+    "summary": "Um chamado de lentidão exige separar resolução e resposta do serviço.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-062.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-062.zip"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "title": "Classificação de fluxos por zona",
+    "track": "Redes e análise de tráfego gravado",
+    "level": "Básico",
+    "summary": "Operação fictícia precisa saber quais fluxos cruzaram segmentos.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-063.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-063.zip"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "title": "Comparação de duas políticas de saída",
+    "track": "Redes e análise de tráfego gravado",
+    "level": "Intermediário",
+    "summary": "Um treinamento quer testar regras antes de qualquer alteração real.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-064.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-064.zip"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "title": "Sequência curta de eventos DNS",
+    "track": "Redes e análise de tráfego gravado",
+    "level": "Intermediário",
+    "summary": "Uma máquina de laboratório tenta resolver dois nomes inventados.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-065.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-065.zip"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "title": "Janela de captura incompleta",
+    "track": "Redes e análise de tráfego gravado",
+    "level": "Intermediário",
+    "summary": "O time recebeu tráfego gravado de uma manutenção que começou antes da coleta.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-066.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-066.zip"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "title": "Prioridade de rede por volume e frequência",
+    "track": "Redes e análise de tráfego gravado",
+    "level": "Intermediário",
+    "summary": "Um backup diário fictício gera mais bytes, mas não mais sessões.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-067.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-067.zip"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "title": "Reconciliação de triplas em logs",
+    "track": "Redes e análise de tráfego gravado",
+    "level": "Intermediário",
+    "summary": "Dois campos de um proxy fictício parecem indicar o mesmo destino, mas não usam o mesmo identificador.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-068.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-068.zip"
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "title": "Qualidade de certificados registrada",
+    "track": "Redes e análise de tráfego gravado",
+    "level": "Básico",
+    "summary": "Uma lista exportada inclui datas de validade de certificados fictícios.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-069.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-069.zip"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "title": "Leitura de perdas e repetição",
+    "track": "Redes e análise de tráfego gravado",
+    "level": "Intermediário",
+    "summary": "Um gráfico simulado apresenta número alto de repetições de mensagens.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-070.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-070.zip"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "title": "Análise resumida de janelas TLS",
+    "track": "Redes e análise de tráfego gravado",
+    "level": "Intermediário",
+    "summary": "O time recebia resumos locais e alterou configuração fictícia de um serviço.",
+    "pages": 10,
+    "pdf": "pdfs/projeto-071.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-071.zip"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "title": "Endereço observado versus identidade",
+    "track": "Redes e análise de tráfego gravado",
+    "level": "Intermediário",
+    "summary": "A equipe quer atribuir eventos por endereço, mas há estação compartilhada.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-072.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-072.zip"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "title": "Diagrama de dependências na manutenção",
+    "track": "Redes e análise de tráfego gravado",
+    "level": "Avançado",
+    "summary": "Uma mudança fictícia exige mapear dependências aprovadas antes de intervir.",
+    "pages": 10,
+    "pdf": "pdfs/projeto-073.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-073.zip"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "title": "Validade de proxy sem depender da rede",
+    "track": "Redes e análise de tráfego gravado",
+    "level": "Intermediário",
+    "summary": "Um proxy simulado tem três códigos de resposta e a equipe quer critério de aceitação.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-074.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-074.zip"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "title": "Dossiê de tráfego de laboratório",
+    "track": "Redes e análise de tráfego gravado",
+    "level": "Avançado",
+    "summary": "A coordenação precisa justificar três decisões sem acessar nenhuma rede real.",
+    "pages": 15,
+    "pdf": "pdfs/projeto-075.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-075.zip"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "title": "Triage de mudança em documento",
+    "track": "Resposta a incidentes fictícios",
+    "level": "Básico",
+    "summary": "Uma equipe detecta diferença entre duas versões de uma política de teste.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-076.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-076.zip"
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "title": "Relato de mensagem suspeita sem abrir",
+    "track": "Resposta a incidentes fictícios",
+    "level": "Intermediário",
+    "summary": "Um aluno reporta um e-mail fictício que pede segredo de conta.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-077.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-077.zip"
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "title": "Custódia de três evidências",
+    "track": "Resposta a incidentes fictícios",
+    "level": "Básico",
+    "summary": "Uma investigação de treino precisa manter a origem de arquivos.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-078.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-078.zip"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "title": "Comunicado interno com fatos limitados",
+    "track": "Resposta a incidentes fictícios",
+    "level": "Intermediário",
+    "summary": "Uma aplicação de biblioteca fictícia ficou fora do ar por 12 minutos.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-079.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-079.zip"
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "title": "Escolha de contenção proporcional",
+    "track": "Resposta a incidentes fictícios",
+    "level": "Intermediário",
+    "summary": "Um componente de formulário em treinamento passa a falhar sem evidência de vazamento.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-080.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-080.zip"
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "title": "Identificação de dados ausentes na investigação",
+    "track": "Resposta a incidentes fictícios",
+    "level": "Intermediário",
+    "summary": "Três depoimentos divergem sobre a origem de registros.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-081.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-081.zip"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "title": "Simulação de reunião pós-incidente",
+    "track": "Resposta a incidentes fictícios",
+    "level": "Intermediário",
+    "summary": "Um erro de catálogo fictício ficou despercebido até o turno seguinte.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-082.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-082.zip"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "title": "Priorização de dois relatos simultâneos",
+    "track": "Resposta a incidentes fictícios",
+    "level": "Intermediário",
+    "summary": "Plantão fictício tem duas ocorrências e um operador.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-083.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-083.zip"
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "title": "Checklist de recuperação validada",
+    "track": "Resposta a incidentes fictícios",
+    "level": "Básico",
+    "summary": "Após restauração fictícia, a equipe precisa mostrar que o serviço voltou a funcionar.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-084.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-084.zip"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "title": "Classificação de ocorrências repetidas",
+    "track": "Resposta a incidentes fictícios",
+    "level": "Intermediário",
+    "summary": "Três alertas parecidos aparecem em dias diferentes.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-085.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-085.zip"
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "title": "Quadro de decisões de incidente",
+    "track": "Resposta a incidentes fictícios",
+    "level": "Intermediário",
+    "summary": "Ninguém registrou quem mudou o estado do incidente de treino.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-086.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-086.zip"
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "title": "Evidência acionável para atendimento",
+    "track": "Resposta a incidentes fictícios",
+    "level": "Intermediário",
+    "summary": "Atendimento recebia logs muito técnicos e precisa dar retorno ao usuário.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-087.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-087.zip"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "title": "Incidente com fator de fuso",
+    "track": "Resposta a incidentes fictícios",
+    "level": "Avançado",
+    "summary": "A ocorrência atravessa meia-noite em dois fusos e é duplicada no registro diário.",
+    "pages": 10,
+    "pdf": "pdfs/projeto-088.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-088.zip"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "title": "Evidências mínimas para comunicar impacto",
+    "track": "Resposta a incidentes fictícios",
+    "level": "Intermediário",
+    "summary": "Um cenário fictício pede dizer quantos registros foram afetados.",
+    "pages": 10,
+    "pdf": "pdfs/projeto-089.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-089.zip"
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "title": "Exercício completo de mesa",
+    "track": "Resposta a incidentes fictícios",
+    "level": "Avançado",
+    "summary": "A coordenação simula perda de acesso a uma estação de atendimento.",
+    "pages": 15,
+    "pdf": "pdfs/projeto-090.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-090.zip"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "title": "Verificação de um arquivo distribuído",
+    "track": "Integridade, backups e recuperação",
+    "level": "Básico",
+    "summary": "Um pacote didático tem manifesto e cópia local.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-091.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-091.zip"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "title": "Restauração seletiva de tabela",
+    "track": "Integridade, backups e recuperação",
+    "level": "Intermediário",
+    "summary": "Um snapshot SQLite de treino deve restaurar tabela sem sobrescrever registros novos.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-092.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-092.zip"
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "title": "Manifesto de cópias de segurança",
+    "track": "Integridade, backups e recuperação",
+    "level": "Básico",
+    "summary": "Duas cópias parecem idênticas, mas uma está incompleta.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-093.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-093.zip"
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "title": "Objetivos de tempo e perda",
+    "track": "Integridade, backups e recuperação",
+    "level": "Intermediário",
+    "summary": "Uma escola quer estimar recuperação com base em exercício anterior.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-094.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-094.zip"
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "title": "Teste de cópia com arquivo de tamanho zero",
+    "track": "Integridade, backups e recuperação",
+    "level": "Intermediário",
+    "summary": "Um exportador criou arquivo vazio que ainda aparece como concluído.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-095.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-095.zip"
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "title": "Rotação documentada de cópias",
+    "track": "Integridade, backups e recuperação",
+    "level": "Intermediário",
+    "summary": "Uma rotina guarda diários e semanais de uma agenda fictícia.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-096.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-096.zip"
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "title": "Recuperação de versão aprovada",
+    "track": "Integridade, backups e recuperação",
+    "level": "Intermediário",
+    "summary": "Uma equipe editou por cima do guia de laboratório.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-097.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-097.zip"
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "title": "Backups com dependências externas",
+    "track": "Integridade, backups e recuperação",
+    "level": "Intermediário",
+    "summary": "Um ZIP de treino não traz fontes referenciadas no manifesto.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-098.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-098.zip"
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "title": "Reprodução limpa de um pacote local",
+    "track": "Integridade, backups e recuperação",
+    "level": "Básico",
+    "summary": "Um guia funciona na máquina original mas pode depender de caminho absoluto.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-099.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-099.zip"
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "title": "Cópia confirmada por amostra",
+    "track": "Integridade, backups e recuperação",
+    "level": "Intermediário",
+    "summary": "Uma operação de treino recebeu 100 documentos e valida só uma amostra planejada.",
+    "pages": 10,
+    "pdf": "pdfs/projeto-100.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-100.zip"
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "title": "Segregação de backups por finalidade",
+    "track": "Integridade, backups e recuperação",
+    "level": "Intermediário",
+    "summary": "Um laboratório mistura rascunhos, arquivos publicados e dados de evidência.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-101.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-101.zip"
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "title": "Recuperação de arquivo parcialmente escrito",
+    "track": "Integridade, backups e recuperação",
+    "level": "Intermediário",
+    "summary": "Um índice JSON simulado foi cortado na última linha.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-102.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-102.zip"
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "title": "Duas gerações de backup",
+    "track": "Integridade, backups e recuperação",
+    "level": "Avançado",
+    "summary": "A cópia recente usa formato novo, mas a ferramenta fictícia ainda conhece o formato antigo.",
+    "pages": 10,
+    "pdf": "pdfs/projeto-103.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-103.zip"
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "title": "Recuperação de índice de pesquisa",
+    "track": "Integridade, backups e recuperação",
+    "level": "Intermediário",
+    "summary": "Um catálogo mantém arquivos, mas perdeu índice de consulta.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-104.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-104.zip"
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "title": "Ensaio de recuperação com evidências",
+    "track": "Integridade, backups e recuperação",
+    "level": "Avançado",
+    "summary": "A equipe quer evidência completa de retorno de um portal fictício.",
+    "pages": 15,
+    "pdf": "pdfs/projeto-105.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-105.zip"
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "title": "Comparação de manifesto mínimo",
+    "track": "Endurecimento e configuração segura",
+    "level": "Básico",
+    "summary": "Uma imagem de treinamento carrega pacotes que não deveriam estar presentes.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-106.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-106.zip"
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "title": "Receita de diretórios temporários",
+    "track": "Endurecimento e configuração segura",
+    "level": "Intermediário",
+    "summary": "Um script fictício deixa estado temporário no diretório de entrega.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-107.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-107.zip"
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "title": "Verificação prévia de política de ambiente",
+    "track": "Endurecimento e configuração segura",
+    "level": "Básico",
+    "summary": "Configurações de demo e produção fictícia aparecem no mesmo pacote.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-108.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-108.zip"
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "title": "Regra de execução sem privilégios",
+    "track": "Endurecimento e configuração segura",
+    "level": "Intermediário",
+    "summary": "Um utilitário local precisa ler um CSV e escrever só relatório.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-109.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-109.zip"
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "title": "Interface de serviço ligada ao ambiente local",
+    "track": "Endurecimento e configuração segura",
+    "level": "Intermediário",
+    "summary": "Software fictício de estudo deveria ficar acessível só à própria estação.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-110.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-110.zip"
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "title": "Aprovação de versão de dependência",
+    "track": "Endurecimento e configuração segura",
+    "level": "Intermediário",
+    "summary": "Uma ferramenta fictícia troca quatro dependências sem documentação.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-111.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-111.zip"
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "title": "Ocultação de segredo em relatório de build",
+    "track": "Endurecimento e configuração segura",
+    "level": "Intermediário",
+    "summary": "Logs inventados repetem valor de variável de treino em mensagem de diagnóstico.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-112.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-112.zip"
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "title": "Catálogo de controles versionado",
+    "track": "Endurecimento e configuração segura",
+    "level": "Intermediário",
+    "summary": "O time precisa saber quando uma opção foi habilitada e por que.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-113.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-113.zip"
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "title": "Arquivo de exemplo sem padrão perigoso",
+    "track": "Endurecimento e configuração segura",
+    "level": "Básico",
+    "summary": "Um template local deve funcionar sem dados sensíveis.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-114.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-114.zip"
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "title": "Desativação de integração não utilizada",
+    "track": "Endurecimento e configuração segura",
+    "level": "Intermediário",
+    "summary": "Uma integração fictícia ainda aparece no manifesto embora não seja usada.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-115.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-115.zip"
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "title": "Limites de configuração para filas locais",
+    "track": "Endurecimento e configuração segura",
+    "level": "Intermediário",
+    "summary": "Um arquivo permite configurar número de tarefas de estudo simultâneas.",
+    "pages": 10,
+    "pdf": "pdfs/projeto-116.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-116.zip"
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "title": "Configuração de logs sem dependência de cor",
+    "track": "Endurecimento e configuração segura",
+    "level": "Intermediário",
+    "summary": "Usuários com diários em texto não podem depender de cores para reparar uma falha.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-117.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-117.zip"
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "title": "Plano de implantação de controles mínimos",
+    "track": "Endurecimento e configuração segura",
+    "level": "Avançado",
+    "summary": "Uma imagem fictícia precisa validar quatro controles antes de ser liberada.",
+    "pages": 10,
+    "pdf": "pdfs/projeto-118.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-118.zip"
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "title": "Desvio corrigido com plano de reversão",
+    "track": "Endurecimento e configuração segura",
+    "level": "Intermediário",
+    "summary": "Uma sala usa intervalo de bloqueio acima da política didática.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-119.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-119.zip"
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "title": "Linha de base para estação didática",
+    "track": "Endurecimento e configuração segura",
+    "level": "Avançado",
+    "summary": "A escola quer aceitar duas imagens idênticas usando a mesma revisão.",
+    "pages": 15,
+    "pdf": "pdfs/projeto-120.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-120.zip"
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "title": "Lista de mudanças que protege dados",
+    "track": "Entrega de software defensiva",
+    "level": "Básico",
+    "summary": "Uma versão fictícia corrige filtro de exportação e troca cores.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-121.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-121.zip"
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "title": "Teste de regressão de autenticação simulada",
+    "track": "Entrega de software defensiva",
+    "level": "Intermediário",
+    "summary": "Um endpoint de treino devolvia conteúdo mesmo sem sessão ativa.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-122.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-122.zip"
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "title": "Revisão de pacote antes de distribuição",
+    "track": "Entrega de software defensiva",
+    "level": "Básico",
+    "summary": "Um ZIP fictício contém arquivos além da lista de entrega.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-123.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-123.zip"
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "title": "Triagem de achados de revisão estática",
+    "track": "Entrega de software defensiva",
+    "level": "Intermediário",
+    "summary": "Um relatório sintético mistura problemas e avisos de estilo.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-124.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-124.zip"
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "title": "Consolidação de alterações de fornecedor",
+    "track": "Entrega de software defensiva",
+    "level": "Intermediário",
+    "summary": "Uma dependência fictícia publica notas em três versões consecutivas.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-125.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-125.zip"
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "title": "Checklist de reversão de uma entrega",
+    "track": "Entrega de software defensiva",
+    "level": "Intermediário",
+    "summary": "Um portal em staging fictício precisa voltar à versão anterior sem perder novo schema.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-126.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-126.zip"
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "title": "Pipeline com teste de artefato gerado",
+    "track": "Entrega de software defensiva",
+    "level": "Intermediário",
+    "summary": "Um relatório de build confirma execução dos testes, mas não verifica o que foi empacotado.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-127.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-127.zip"
+      }
+    ]
+  },
+  {
+    "id": 128,
+    "title": "Revisão de configuração por pares",
+    "track": "Entrega de software defensiva",
+    "level": "Intermediário",
+    "summary": "Uma linha muda acesso a uma pasta de treinamento.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-128.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-128.zip"
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "title": "Tabela de exposição de dados por saída",
+    "track": "Entrega de software defensiva",
+    "level": "Básico",
+    "summary": "A aplicação produz console, arquivo e interface, com campos diferentes.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-129.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-129.zip"
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "title": "Status de aprovação por evidência",
+    "track": "Entrega de software defensiva",
+    "level": "Intermediário",
+    "summary": "Um pipeline trata etapa ignorada como aprovada, gerando falsa confiança.",
+    "pages": 10,
+    "pdf": "pdfs/projeto-130.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-130.zip"
+      }
+    ]
+  },
+  {
+    "id": 131,
+    "title": "Licenças e avisos em pacote distribuível",
+    "track": "Entrega de software defensiva",
+    "level": "Intermediário",
+    "summary": "Um ZIP fictício inclui fontes, ícones e código local com requisitos distintos.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-131.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-131.zip"
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "title": "Controle de configuração por ambiente",
+    "track": "Entrega de software defensiva",
+    "level": "Intermediário",
+    "summary": "A equipe quer evitar que dados de demo apareçam em distribuição.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-132.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-132.zip"
+      }
+    ]
+  },
+  {
+    "id": 133,
+    "title": "Análise de risco da versão candidata",
+    "track": "Entrega de software defensiva",
+    "level": "Avançado",
+    "summary": "Uma atualização fictícia muda tratamento de exceções, exportação e filtros.",
+    "pages": 10,
+    "pdf": "pdfs/projeto-133.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-133.zip"
+      }
+    ]
+  },
+  {
+    "id": 134,
+    "title": "Teste de instalação sem rede",
+    "track": "Entrega de software defensiva",
+    "level": "Intermediário",
+    "summary": "Um pacote de treinamento promete rodar em modo local, mas faltam arquivos.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-134.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-134.zip"
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "title": "Entrega reproduzível com manifesto",
+    "track": "Entrega de software defensiva",
+    "level": "Avançado",
+    "summary": "O time entrega um ZIP fictício e quer provar o que foi testado.",
+    "pages": 15,
+    "pdf": "pdfs/projeto-135.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-135.zip"
+      }
+    ]
+  },
+  {
+    "id": 136,
+    "title": "Painel de segurança de biblioteca fictícia",
+    "track": "Portfólio e casos integrados",
+    "level": "Básico",
+    "summary": "A direção precisa distinguir falhas conhecidas de avisos repetidos.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-136.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-136.zip"
+      }
+    ]
+  },
+  {
+    "id": 137,
+    "title": "Relatório executivo com controle de sigilo",
+    "track": "Portfólio e casos integrados",
+    "level": "Intermediário",
+    "summary": "Duas versões de um parecer precisam falar a públicos diferentes.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-137.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-137.zip"
+      }
+    ]
+  },
+  {
+    "id": 138,
+    "title": "Caso prático de revisão de consulta",
+    "track": "Portfólio e casos integrados",
+    "level": "Básico",
+    "summary": "Uma aplicação de estoque fictícia busca descrições por termo com proteção dos valores.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-138.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-138.zip"
+      }
+    ]
+  },
+  {
+    "id": 139,
+    "title": "Organização de evidências de laboratório",
+    "track": "Portfólio e casos integrados",
+    "level": "Intermediário",
+    "summary": "Um projeto de portfólio precisa mostrar o resultado sem publicar logs da equipe.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-139.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-139.zip"
+      }
+    ]
+  },
+  {
+    "id": 140,
+    "title": "Capstone de recuperação documental",
+    "track": "Portfólio e casos integrados",
+    "level": "Intermediário",
+    "summary": "A entrega de documentos fictícios falha após atualização de catálogo.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-140.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-140.zip"
+      }
+    ]
+  },
+  {
+    "id": 141,
+    "title": "Portfólio de identidade temporária",
+    "track": "Portfólio e casos integrados",
+    "level": "Intermediário",
+    "summary": "Uma organização demonstrativa precisa de acessos temporários auditáveis.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-141.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-141.zip"
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "title": "Mudança de política com métricas",
+    "track": "Portfólio e casos integrados",
+    "level": "Intermediário",
+    "summary": "Uma equipe reduziu coleta de e-mail mas precisa comprovar que a métrica continua útil.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-142.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-142.zip"
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "title": "Painel de disponibilidade com tempo ambíguo",
+    "track": "Portfólio e casos integrados",
+    "level": "Intermediário",
+    "summary": "Duas fontes discordam no minuto em que o serviço fictício retornou.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-143.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-143.zip"
+      }
+    ]
+  },
+  {
+    "id": 144,
+    "title": "Relatório de exposição de uma entrega digital",
+    "track": "Portfólio e casos integrados",
+    "level": "Básico",
+    "summary": "Um kit fictício contém links de amostra e conteúdo reservado.",
+    "pages": 3,
+    "pdf": "pdfs/projeto-144.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-144.zip"
+      }
+    ]
+  },
+  {
+    "id": 145,
+    "title": "Caso de fornecedor com baixa visibilidade",
+    "track": "Portfólio e casos integrados",
+    "level": "Intermediário",
+    "summary": "Um parceiro fictício entrega dois relatórios que não comprovam os controles alegados.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-145.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-145.zip"
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "title": "Projeto de detecção de alteração de arquivo",
+    "track": "Portfólio e casos integrados",
+    "level": "Intermediário",
+    "summary": "Uma equipe fictícia quer evidência quando o pacote aprovado mudar.",
+    "pages": 10,
+    "pdf": "pdfs/projeto-146.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-146.zip"
+      }
+    ]
+  },
+  {
+    "id": 147,
+    "title": "Auditoria de consentimento em interface",
+    "track": "Portfólio e casos integrados",
+    "level": "Intermediário",
+    "summary": "Uma inscrição de demonstração deve guardar decisão sem coletar dado em excesso.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-147.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-147.zip"
+      }
+    ]
+  },
+  {
+    "id": 148,
+    "title": "Plano de segurança de escola fictícia",
+    "track": "Portfólio e casos integrados",
+    "level": "Avançado",
+    "summary": "Uma sala de aula em nuvem simula interrupções, logs incompletos e revisão de acesso.",
+    "pages": 10,
+    "pdf": "pdfs/projeto-148.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-148.zip"
+      }
+    ]
+  },
+  {
+    "id": 149,
+    "title": "Revisão por evidência de uma suíte defensiva",
+    "track": "Portfólio e casos integrados",
+    "level": "Intermediário",
+    "summary": "A direção quer aprovar treino com testes reais, sem depender do número de páginas.",
+    "pages": 6,
+    "pdf": "pdfs/projeto-149.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-149.zip"
+      }
+    ]
+  },
+  {
+    "id": 150,
+    "title": "Sala de operações de um portal fictício",
+    "track": "Portfólio e casos integrados",
+    "level": "Avançado",
+    "summary": "A equipe precisa unir telemetria, acesso e recuperação sem tocar em sistemas reais.",
+    "pages": 15,
+    "pdf": "pdfs/projeto-150.pdf",
+    "assets": [
+      {
+        "label": "Arquivos de prática",
+        "url": "arquivos/projeto-150.zip"
+      }
+    ]
+  }
+]
