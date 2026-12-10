@@ -1,0 +1,13 @@
+MODUS ACADEMIA | Biblioteca corrigida
+
+No Windows: clique com o botão direito no ZIP, escolha “Extrair tudo” e
+abra index.html dentro da pasta extraída. Não abra o HTML de dentro do ZIP
+ou da prévia do Drive. Não precisa de servidor local.
+
+O botão “Abrir PDF” abre o leitor da biblioteca. Se o seu navegador não
+exibir a prévia, escolha “Abrir PDF em outra aba” dentro do leitor. Também
+há a “Lista direta dos 150 PDFs” e os arquivos na pasta pdfs.
+
+Para hospedar, envie toda a pasta extraída, preservando as subpastas pdfs
+e arquivos. Substitua o pacote anterior pelo atualizado. A disponibilidade
+de download e prévia embutida pode variar conforme o navegador.
